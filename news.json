@@ -1,0 +1,63 @@
+{
+  "entries": [
+    {
+      "id": "welcome",
+      "date": "2026-11-20",
+      "tag": "Welcome",
+      "title": "Welcome to Primal Rush",
+      "summary": "Thank you for joining the hunt! I'm Victor, the developer, and I'm truly grateful you're here.",
+      "image": "news_welcome",
+      "url": "",
+      "urlLabel": "",
+      "body": [
+        "Hi, I'm Victor. Thank you for trying the Primal Rush demo, it means the world to me.",
+        "I hope you enjoy playing it as much as I've enjoyed making it.",
+        "Hunt solo, or team up with up to two friends. Every run is different, and the progression runs deep.",
+        "This demo is still being shaped, and what you tell me decides where the game goes next. I'm really looking forward to your feedback.",
+        "Good hunting! - Victor"
+      ]
+    },
+    {
+      "id": "steam",
+      "date": "2026-11-20",
+      "tag": "Steam",
+      "title": "The Steam page is live: go wishlist!",
+      "summary": "Primal Rush has its own Steam page. Wishlisting is free, and it's the best way to help the game find more hunters.",
+      "image": "news_steam",
+      "url": "https://store.steampowered.com/app/1950120",
+      "urlLabel": "Wishlist on Steam",
+      "body": [
+        "Wishlisting takes one click and costs nothing.",
+        "It helps Steam show Primal Rush to more hunters, and you'll hear about it when the full game is out."
+      ]
+    },
+    {
+      "id": "community",
+      "date": "2026-11-20",
+      "tag": "Community",
+      "title": "The Discord server is here",
+      "summary": "Share your runs, report bugs, talk builds with other hunters and chat with the developer.",
+      "image": "news_community",
+      "url": "https://discord.gg/bzz69MFBaA",
+      "urlLabel": "Join the Discord",
+      "body": [
+        "Discord: discord.gg/bzz69MFBaA",
+        "Follow @PrimalRushGame on X for news and clips."
+      ]
+    },
+    {
+      "id": "demo-survey",
+      "date": "2026-11-20",
+      "tag": "Demo",
+      "title": "Tell us what you think",
+      "summary": "Played the demo? Please fill out the demo survey. It only takes a few minutes, and every answer shapes the game.",
+      "image": "news_survey",
+      "url": "https://tally.so/r/Qo72Kl",
+      "urlLabel": "Take the survey",
+      "body": [
+        "Tell me what you loved, what felt off, and what you want to see next.",
+        "You can also share feedback and ideas on Discord."
+      ]
+    }
+  ]
+}
